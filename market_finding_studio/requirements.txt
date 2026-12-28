@@ -1,0 +1,10 @@
+streamlit>=1.52
+pandas>=2.1
+numpy>=1.26
+pillow>=10.1
+plotly>=5.20
+openpyxl>=3.1
+xlsxwriter>=3.1
+rapidocr-onnxruntime>=1.4; python_version < "3.13"
+rapidocr>=3.0; python_version >= "3.13"
+onnxruntime>=1.17; python_version >= "3.13"
